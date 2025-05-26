@@ -12,7 +12,6 @@ Este projeto tem como objetivo desenvolver um sistema de doação de alimentos q
 De acordo com dados da ONU, cerca de 1,3 bilhão de toneladas de alimentos são desperdiçadas todos os anos, enquanto milhões de pessoas enfrentam insegurança alimentar. A proposta deste projeto se baseia na análise de mercado de plataformas colaborativas, como "Tem Açúcar?" e "Banco de Alimentos", que demonstram crescente aceitação de modelos baseados em solidariedade e compartilhamento de recursos.
 
 Este sistema visa preencher lacunas desses modelos existentes, oferecendo:
-- Cadastro e filtragem geográfica de doações.
 - Interface simples para doadores e receptores.
 - Notificações em tempo real.
 - Sistema de avaliação para segurança e confiança.
