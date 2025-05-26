@@ -1,13 +1,13 @@
 Welcome to the Estevaofl1ma wiki!
-# 🍽️ Sistema de Doação de Alimentos
+#  Sistema de Doação de Alimentos
 
-## 📌 Proposta do Projeto
+## Proposta do Projeto
 
 Este projeto tem como objetivo desenvolver um sistema de doação de alimentos que conecte doadores (pessoas ou estabelecimentos com excedente de comida) a receptores (pessoas em situação de vulnerabilidade social). O sistema busca reduzir o desperdício de alimentos e promover a solidariedade por meio de uma plataforma acessível e eficiente.
 
 ---
 
-## 🎯 Justificativa
+## Justificativa
 
 De acordo com dados da ONU, cerca de 1,3 bilhão de toneladas de alimentos são desperdiçadas todos os anos, enquanto milhões de pessoas enfrentam insegurança alimentar. A proposta deste projeto se baseia na análise de mercado de plataformas colaborativas, como "Tem Açúcar?" e "Banco de Alimentos", que demonstram crescente aceitação de modelos baseados em solidariedade e compartilhamento de recursos.
 
@@ -33,7 +33,7 @@ Criar uma aplicação web/mobile intuitiva que permita:
 
 ---
 
-## ✅ Requisitos Funcionais (alto nível)
+## Requisitos Funcionais (alto nível)
 
 - Cadastro e login de usuários.
 - Diferenciação de perfis: doador e receptor.
@@ -54,16 +54,18 @@ Criar uma aplicação web/mobile intuitiva que permita:
 
 ---
 
-## 👥 Histórias de Usuário (exemplos)
+##  Histórias de Usuário (exemplos)
 
-### 🧍 Como doador:
+###  Como doador:
 > Quero cadastrar alimentos que sobram em minha casa para que alguém que precise possa aproveitá-los, evitando o desperdício.
 
-### 🧍 Como receptor:
+### Como receptor:
 > Quero visualizar alimentos próximos de mim com validade ainda boa, para que eu possa buscar e me alimentar com dignidade.
 
-### 🧍 Como ambos:
+### Como ambos:
 > Quero poder avaliar outros usuários para que a comunidade saiba quem são os doadores e receptores confiáveis.
+
+
 
 
 
