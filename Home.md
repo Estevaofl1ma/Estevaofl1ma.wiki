@@ -18,13 +18,13 @@ Este sistema visa preencher lacunas desses modelos existentes, oferecendo:
 
 ---
 
-## 🧩 Declaração do Problema
+##  Declaração do Problema
 
 Alimentos em bom estado são frequentemente desperdiçados por famílias e estabelecimentos, enquanto muitas pessoas não têm o suficiente para se alimentar. Faltam ferramentas tecnológicas práticas que conectem diretamente doadores e receptores de forma simples, segura e eficiente.
 
 ---
 
-## 💡 Declaração da Solução
+##  Declaração da Solução
 
 Criar uma aplicação web/mobile intuitiva que permita:
 - Doador cadastrar alimentos disponíveis para doação.
@@ -45,7 +45,7 @@ Criar uma aplicação web/mobile intuitiva que permita:
 
 ---
 
-## 🚫 Requisitos Não Funcionais
+## Requisitos Não Funcionais
 
 - Interface intuitiva e responsiva (web e mobile).
 - Armazenamento seguro de dados com criptografia de senhas.
