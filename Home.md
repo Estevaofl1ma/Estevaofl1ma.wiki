@@ -13,6 +13,7 @@ De acordo com dados da ONU, cerca de 1,3 bilhão de toneladas de alimentos são 
 
 Este sistema visa preencher lacunas desses modelos existentes, oferecendo:
 - Interface simples para doadores e receptores.
+- Buscar pontos de doação mapeados e designados dentro da localidade
 - Notificações em tempo real.
 - Sistema de avaliação para segurança e confiança.
 
@@ -49,7 +50,6 @@ Criar uma aplicação web/mobile intuitiva que permita:
 
 - Interface intuitiva e responsiva (web e mobile).
 - Armazenamento seguro de dados com criptografia de senhas.
-- Tempo de resposta inferior a 2 segundos.
 - Plataforma escalável com suporte a múltiplos acessos simultâneos.
 
 ---
