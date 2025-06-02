@@ -1,4 +1,4 @@
-Welcome to the Estevaofl1ma wiki!
+
 #  Sistema de Doação de Alimentos
 
 ## Proposta do Projeto
