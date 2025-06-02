@@ -3,7 +3,7 @@ Welcome to the Estevaofl1ma wiki!
 
 ## Proposta do Projeto
 
-Este projeto tem como objetivo desenvolver um sistema de doação de alimentos que conecte doadores (pessoas ou estabelecimentos com excedente de comida) a receptores (pessoas em situação de vulnerabilidade social). O sistema busca reduzir o desperdício de alimentos e promover a solidariedade por meio de uma plataforma acessível e eficiente.
+Este projeto tem como objetivo desenvolver um sistema de doação de alimentos que conecte doadores (pessoas ou estabelecimentos com excedente de comida) O sistema busca reduzir o desperdício de alimentos e promover a solidariedade por meio de uma plataforma acessível e eficiente.
 
 ---
 
@@ -65,7 +65,63 @@ Criar uma aplicação web/mobile intuitiva que permita:
 ### Como ambos:
 > Quero poder avaliar outros usuários para que a comunidade saiba quem são os doadores e receptores confiáveis.
 
+# Diagrama de Negócios
 
+![Doação de Alimentos](https://github.com/user-attachments/assets/b5b150f8-0adf-4cd5-85bc-05a78bb7f450)
 
+# Diagrama de Negócio
+
+## Atores do Processo
+
+### Doador
+- Pessoa física ou jurídica (como supermercados, restaurantes ou produtores).
+- Responsável por iniciar o processo ao oferecer alimentos excedentes em condições apropriadas para consumo.
+
+### Receptor / ONG
+- Entidade responsável por receber, avaliar e organizar a distribuição dos alimentos.
+- Atua como intermediária entre o doador e o beneficiário.
+- Realiza a triagem de qualidade dos alimentos e cuida da logística de entrega.
+
+### Beneficiário
+- Pessoa ou família atendida pela ONG.
+- Recebe os alimentos doados após o processo de análise e distribuição.
+
+## Principais Atividades do Processo
+
+### Faz Doação
+O doador registra ou entrega os alimentos por meio da plataforma ou diretamente no ponto de coleta. Essa ação inicia o fluxo de doação.
+
+### Analisa Qualidade do Alimento
+A ONG realiza a triagem dos alimentos recebidos, verificando aspectos como:
+- Data de validade;
+- Condição de armazenamento;
+- Tipo e categoria dos alimentos.
+
+A análise assegura que apenas alimentos seguros cheguem aos beneficiários.
+
+### Recebe a Doação
+Etapa final do processo, na qual os alimentos aprovados são entregues às pessoas atendidas pelas ONGs.
+
+## Visão Geral do Processo
+
+Este fluxo de negócio busca garantir:
+- Segurança e qualidade dos alimentos doados;
+- Redução de desperdício;
+- Distribuição eficiente e rastreável;
+- Apoio a populações em situação de vulnerabilidade.
+
+## Papel do Aplicativo
+
+O sistema atua como uma plataforma de integração entre os participantes do processo:
+
+```
+Doador → Receptor/ONG → Beneficiário
+```
+
+Funcionalidades principais:
+- Cadastro de doações e recebimentos;
+- Registro e acompanhamento das análises de qualidade;
+- Organização das entregas;
+- Comunicação entre os atores envolvidos.
 
 
