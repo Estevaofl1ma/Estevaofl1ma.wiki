@@ -69,8 +69,6 @@ Criar uma aplicação web/mobile intuitiva que permita:
 
 ![Doação de Alimentos](https://github.com/user-attachments/assets/b5b150f8-0adf-4cd5-85bc-05a78bb7f450)
 
-# Diagrama de Negócio
-
 ## Atores do Processo
 
 ### Doador
@@ -124,4 +122,54 @@ Funcionalidades principais:
 - Organização das entregas;
 - Comunicação entre os atores envolvidos.
 
+# Diagrama de Atividade
+
+![Doação de Alimentos](https://github.com/user-attachments/assets/c15214f7-9994-4304-a6d6-fc5b9823ed18)
+
+# Diagrama de Atividades – Processo de Doação de Alimentos
+
+Este diagrama de atividades descreve o fluxo operacional do processo de doação de alimentos em uma plataforma que conecta doadores, ONGs (receptores) e beneficiários.
+
+Ele ilustra as ações executadas por cada participante, as decisões envolvidas e o encadeamento das tarefas desde a oferta da doação até a retirada final pelo beneficiário.
+
+## Participantes 
+
+### Doador
+- Responsável por iniciar o processo ao oferecer os alimentos.
+- Atua até a entrega inicial.
+
+### Receptor (ONG)
+- Responsável pela triagem e validação dos alimentos.
+- Decide se o item é apropriado para doação.
+- Organiza a entrega para o beneficiário.
+
+### Beneficiário
+- Responsável por retirar os alimentos quando estes estiverem disponíveis e aprovados.
+
+---
+
+## Etapas do Processo
+
+### 1. Doar alimento
+O doador inicia o processo ao registrar ou entregar alimentos à ONG.
+
+### 2. Receber alimento para análise
+A ONG (receptor) registra o recebimento da doação para fins de triagem.
+
+### 3. Analisar qualidade do alimento
+A ONG avalia:
+- Condições de higiene;
+- Validade;
+- Tipo de alimento;
+- Conservação.
+
+### 4. Decisão de qualidade
+- **Se o alimento estiver impróprio**, ele é **devolvido ao doador** e o processo **é encerrado**.
+- **Se o alimento estiver próprio**, segue-se para a próxima etapa.
+
+### 5. Confirmar recebimento do alimento
+A ONG confirma formalmente o recebimento e disponibilidade do item no sistema.
+
+### 6. Retirar doação disponível
+O beneficiário é notificado ou informado sobre a disponibilidade e realiza a retirada.
 
