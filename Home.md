@@ -14,10 +14,10 @@ De acordo com dados da ONU, cerca de 1,3 bilhão de toneladas de alimentos são 
 
 Este sistema visa preencher lacunas desses modelos existentes, oferecendo:
 
-- Interface simples para doadores e ONGs.
-- Mapeamento de pontos de doação físicos por localidade.
-- Notificações em tempo real para doadores e ONGs.
-- Sistema de avaliação para reforçar segurança e confiança.
+* Interface simples para doadores e ONGs.
+* Mapeamento de pontos de doação físicos por localidade.
+* Notificações em tempo real para doadores e ONGs.
+* Sistema de avaliação para reforçar segurança e confiança.
 
 ---
 
@@ -31,42 +31,45 @@ Alimentos em bom estado são frequentemente desperdiçados por famílias e estab
 
 Criar uma aplicação web/mobile intuitiva que permita:
 
-- Doador cadastrar alimentos disponíveis para doação.
-- ONG visualizar e reservar alimentos por localização.
-- Notificações, avaliações e controle de histórico de doações.
-- Beneficiários, mesmo sem acesso à tecnologia, serem atendidos via cadastro e logística das ONGs.
+* Doador cadastrar alimentos disponíveis para doação.
+* ONG visualizar e reservar alimentos por localização.
+* Notificações, avaliações e controle de histórico de doações.
+* Beneficiários, mesmo sem acesso à tecnologia, serem atendidos via cadastro e logística das ONGs.
 
 ---
 
 ## Requisitos Funcionais (alto nível)
 
-- Cadastro e login de usuários.
-- Diferenciação de perfis: doador e ONG.
-- Cadastro de alimentos com informações detalhadas.
-- Listagem de alimentos disponíveis com filtros.
-- Reserva de alimentos pelas ONGs.
-- Notificações em tempo real.
-- Sistema de avaliação entre doadores e ONGs.
+* Cadastro e login de usuários.
+* Diferenciação de perfis: doador e ONG.
+* Cadastro de alimentos com informações detalhadas.
+* Listagem de alimentos disponíveis com filtros.
+* Reserva de alimentos pelas ONGs.
+* Notificações em tempo real.
+* Sistema de avaliação entre doadores e ONGs.
 
 ---
 
 ## Requisitos Não Funcionais
 
-- Interface intuitiva e responsiva (web e mobile).
-- Armazenamento seguro de dados com criptografia de senhas.
-- Plataforma escalável com suporte a múltiplos acessos simultâneos.
+* Interface intuitiva e responsiva (web e mobile).
+* Armazenamento seguro de dados com criptografia de senhas.
+* Plataforma escalável com suporte a múltiplos acessos simultâneos.
 
 ---
 
 ## Histórias de Usuário (exemplos)
 
 ### Como doador:
+
 > Quero cadastrar alimentos que sobram em minha casa para que alguém que precise possa aproveitá-los, evitando o desperdício.
 
 ### Como ONG:
+
 > Quero visualizar alimentos próximos de mim com validade ainda boa, para que eu possa recolhê-los e distribuir às pessoas em situação de rua.
 
 ### Como ambos:
+
 > Quero poder avaliar outros usuários para que a comunidade saiba quem são os doadores e ONGs confiáveis.
 
 ---
@@ -78,34 +81,41 @@ Criar uma aplicação web/mobile intuitiva que permita:
 ## Atores do Processo
 
 ### Doador
-- Pessoa física ou jurídica (como supermercados, restaurantes ou produtores).
-- Responsável por iniciar o processo ao oferecer alimentos excedentes em condições apropriadas para consumo.
+
+* Pessoa física ou jurídica (como supermercados, restaurantes ou produtores).
+* Responsável por iniciar o processo ao oferecer alimentos excedentes em condições apropriadas para consumo.
 
 ### Receptor / ONG
-- Entidade responsável por receber, avaliar e organizar a distribuição dos alimentos.
-- Atua como ponte entre o doador e o beneficiário.
-- Realiza a triagem de qualidade dos alimentos e cuida da logística de entrega.
+
+* Entidade responsável por receber, avaliar e organizar a distribuição dos alimentos.
+* Atua como ponte entre o doador e o beneficiário.
+* Realiza a triagem de qualidade dos alimentos e cuida da logística de entrega.
 
 ### Beneficiário
-- Pessoa em situação de rua ou vulnerabilidade social.
-- Recebe os alimentos por meio da ONG, sem necessidade de acesso à tecnologia.
+
+* Pessoa em situação de rua ou vulnerabilidade social.
+* Recebe os alimentos por meio da ONG, sem necessidade de acesso à tecnologia.
 
 ---
 
 ## Principais Atividades do Processo
 
 ### Faz Doação
+
 O doador registra os alimentos na plataforma ou entrega diretamente em um ponto de coleta da ONG. Essa ação inicia o fluxo de doação.
 
 ### Analisa Qualidade do Alimento
+
 A ONG realiza a triagem dos alimentos recebidos, verificando:
-- Data de validade;
-- Condição de armazenamento;
-- Tipo e categoria dos alimentos.
+
+* Data de validade;
+* Condição de armazenamento;
+* Tipo e categoria dos alimentos.
 
 A análise assegura que apenas alimentos seguros cheguem aos beneficiários.
 
 ### Recebe a Doação
+
 Etapa final do processo, na qual os alimentos aprovados são entregues pela ONG às pessoas em situação de vulnerabilidade.
 
 ---
@@ -114,10 +124,10 @@ Etapa final do processo, na qual os alimentos aprovados são entregues pela ONG 
 
 Este fluxo de negócio busca garantir:
 
-- Segurança e qualidade dos alimentos doados;
-- Redução de desperdício;
-- Distribuição eficiente e rastreável;
-- Apoio a populações em situação de vulnerabilidade social.
+* Segurança e qualidade dos alimentos doados;
+* Redução de desperdício;
+* Distribuição eficiente e rastreável;
+* Apoio a populações em situação de vulnerabilidade social.
 
 ---
 
@@ -131,10 +141,10 @@ Doador → Receptor/ONG → Beneficiário (sem acesso direto ao app)
 
 Funcionalidades principais:
 
-- Cadastro de doações e recebimentos;
-- Registro e acompanhamento das análises de qualidade;
-- Organização das entregas;
-- Comunicação entre os atores envolvidos.
+* Cadastro de doações e recebimentos;
+* Registro e acompanhamento das análises de qualidade;
+* Organização das entregas;
+* Comunicação entre os atores envolvidos.
 
 ---
 
@@ -148,38 +158,121 @@ Este diagrama representa o fluxo operacional do processo de doação, com destaq
 
 ### Participantes
 
-- **Doador**: Realiza o cadastro e entrega dos alimentos.
-- **ONG (Receptor)**: Responsável pela triagem, confirmação e logística da entrega.
-- **Beneficiário**: Recebe os alimentos presencialmente da ONG.
+* **Doador**: Realiza o cadastro e entrega dos alimentos.
+* **ONG (Receptor)**: Responsável pela triagem, confirmação e logística da entrega.
+* **Beneficiário**: Recebe os alimentos presencialmente da ONG.
 
 ---
 
 ## Etapas do Processo
 
 ### 1. Doar alimento
+
 O doador registra e entrega alimentos à ONG.
 
 ### 2. Receber alimento para análise
+
 A ONG confirma o recebimento para fins de triagem.
 
 ### 3. Analisar qualidade do alimento
+
 São avaliados:
-- Condições de higiene;
-- Validade;
-- Tipo e conservação dos itens.
+
+* Condições de higiene;
+* Validade;
+* Tipo e conservação dos itens.
 
 ### 4. Decisão de qualidade
-- Se **impróprio**, o alimento é devolvido ao doador e o processo é encerrado.
-- Se **próprio**, passa à etapa seguinte.
+
+* Se **impróprio**, o alimento é devolvido ao doador e o processo é encerrado.
+* Se **próprio**, passa à etapa seguinte.
 
 ### 5. Confirmar recebimento do alimento
+
 A ONG confirma a aceitação formal e registra no sistema.
 
 ### 6. Retirar doação disponível
+
 A ONG organiza a entrega direta do alimento ao beneficiário (sem uso da plataforma pelo destinatário final).
 
 ---
 
-## Conclusão
+## Modelagem de Classes
 
-Este sistema visa promover uma conexão eficiente entre doadores e ONGs, garantindo que alimentos em bom estado cheguem às pessoas que mais precisam, mesmo que estas não tenham acesso à tecnologia. A proposta contribui para a redução do desperdício e o combate à fome com responsabilidade, empatia e inovação.
+### Objetivo
+
+Modelar as classes que representam os componentes do sistema, com foco nas relações entre doadores, ONGs, alimentos e beneficiários, considerando o fluxo de doação desde o cadastro até a entrega.
+
+### Classes Principais
+
+#### `Doador`
+
+* **Atributos:**
+
+  * id: int
+  * nome: string
+  * email: string
+  * telefone: string
+  * endereco: string
+* **Associações:**
+
+  * 1 Doador *doa* 0..\* Alimento
+
+#### `Alimento`
+
+* **Atributos:**
+
+  * id: int
+  * nome: string
+  * validade: date
+  * categoria: string
+  * quantidade: int
+  * status: string (ex: "Pendente", "Aceito", "Recusado")
+* **Associações:**
+
+  * 1 Alimento *pertence a* 1 Doador
+  * 1 Alimento *analisado por* 1 ONG
+
+#### `ONG`
+
+* **Atributos:**
+
+  * id: int
+  * nome: string
+  * cnpj: string
+  * email: string
+  * endereco: string
+* **Associações:**
+
+  * 1 ONG *analisa* 0..\* Alimento
+  * 1 ONG *entrega para* 0..\* Beneficiario
+
+#### `Beneficiario`
+
+* **Atributos:**
+
+  * id: int
+  * nome: string
+  * situacao: string ("em situação de rua", "vulnerabilidade", etc)
+* **Associações:**
+
+  * 1 Beneficiario *recebe* 0..\* Alimento (por intermediação da ONG)
+
+### Multiplicidades (Resumo)
+
+* Um `Doador` pode doar vários `Alimentos` (1\:N)
+* Um `Alimento` pertence a exatamente um `Doador` (N:1)
+* Uma `ONG` pode receber vários `Alimentos` (1\:N)
+* Um `Alimento` é analisado por uma única `ONG` (1:1)
+* Uma `ONG` pode atender vários `Beneficiarios` (1\:N)
+* Um `Beneficiario` pode receber vários `Alimentos` (1\:N)
+
+### Observações
+
+* A associação entre `Alimento` e `Beneficiario` é indireta, mediada pela ONG.
+* Avaliações ou históricos de doações poderão ser adicionados como classes auxiliares futuramente (`Avaliacao`, `HistoricoDoacao`).
+
+### Diagrama de Classe (a ser anexado abaixo)
+
+![Diagrama de Classe]
+
