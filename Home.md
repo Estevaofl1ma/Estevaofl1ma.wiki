@@ -274,5 +274,5 @@ Modelar as classes que representam os componentes do sistema, com foco nas rela√
 
 ### Diagrama de Classe (a ser anexado abaixo)
 
-![Diagrama de Classe]
+[Diagram de Classe.pdf](https://github.com/user-attachments/files/20986561/Diagram.de.Classe.pdf)
 
