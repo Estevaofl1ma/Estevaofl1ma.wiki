@@ -199,6 +199,10 @@ A ONG organiza a entrega direta do alimento ao beneficiário (sem uso da platafo
 
 ## Modelagem de Classes
 
+### Diagrama de Classe
+
+![Diagrama de Classes - Sistema Doador de Alimento](https://github.com/user-attachments/assets/9bf57ccb-19f4-4702-85cc-59eb5261f615)
+
 ### Objetivo
 
 Modelar as classes que representam os componentes do sistema, com foco nas relações entre doadores, ONGs, alimentos e beneficiários, considerando o fluxo de doação desde o cadastro até a entrega.
@@ -272,7 +276,6 @@ Modelar as classes que representam os componentes do sistema, com foco nas rela�
 * A associação entre `Alimento` e `Beneficiario` é indireta, mediada pela ONG.
 * Avaliações ou históricos de doações poderão ser adicionados como classes auxiliares futuramente (`Avaliacao`, `HistoricoDoacao`).
 
-### Diagrama de Classe (a ser anexado abaixo)
 
-[Diagram de Classe.pdf](https://github.com/user-attachments/files/20986561/Diagram.de.Classe.pdf)
+
 
