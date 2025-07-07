@@ -1,5 +1,4 @@
 
-![Diagrama de Classes - Sistema Doador de Alimento](https://github.com/user-attachments/assets/f92af86e-3edd-413b-ac69-00cf0bf5b723)
 # Sistema de Doação de Alimentos
 
 ## Proposta do Projeto
