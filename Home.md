@@ -204,6 +204,14 @@ A ONG organiza a entrega direta do alimento ao beneficiário (sem uso da platafo
 
 ![Class Diagram0](https://github.com/user-attachments/assets/7d57fdc6-9db7-4b03-a03c-f708ceca4709)
 
+O sistema de doação de alimentos é composto por entidades fundamentais que representam os principais participantes e processos envolvidos na coleta, análise, armazenamento e distribuição de alimentos. A classe Doador representa a pessoa física ou jurídica responsável por realizar doações de alimentos, contendo informações como nome, e-mail, telefone e status de cadastro, que pode ser pendente, aprovado ou rejeitado. A ONG, representada pela classe ONG, é a organização responsável por gerenciar o processo de recebimento, análise e distribuição dos alimentos. Cada ONG está associada a um Endereco, modelado como uma composição, pois não existe fora da ONG.
+
+As doações são registradas por meio da classe Doacao, que possui uma data e um status, e compõem obrigatoriamente um ou mais objetos da classe Alimento, ou seja, os alimentos só existem dentro de uma doação. Cada alimento possui atributos como nome, validade, quantidade e dois campos enumerados: StatusAlimento (aguardando análise, aprovado, rejeitado ou entregue) e TipoAlimento (perecível, não perecível, bebida ou pronto para consumo). Além disso, cada alimento pertence a uma Categoria, como frutas, grãos ou laticínios, que ajuda na organização e filtragem dos itens armazenados.
+
+Os alimentos doados são armazenados nos estoques gerenciados pela ONG. A classe Estoque representa esse controle, contendo as datas de entrada e saída dos alimentos, além da quantidade atual disponível. A ligação entre estoque e alimento é uma associação, pois os alimentos são oriundos da doação e apenas referenciados pelo estoque. A ONG também é responsável por realizar análises de qualidade dos alimentos por meio da classe Analise, que contém informações como data, resultado, observações e o responsável técnico. Cada análise está diretamente ligada a um único alimento.
+
+A distribuição dos alimentos é feita por meio de PontosDeDistribuicao, que são locais organizados pela ONG para atender os beneficiados. Cada ponto possui informações como nome, data, local, responsável, horário de início e fim, status e observações da operação. Esses pontos atendem diversos Beneficiados, que são pessoas em situação de vulnerabilidade social. Cada beneficiado possui nome e uma situação específica representada por um enum (SituacaoBeneficiado), como em situação de rua, desempregado, refugiado, baixa renda, entre outros. A relação entre beneficiados e pontos de distribuição é muitos-para-muitos, permitindo que uma pessoa possa ser atendida por diferentes pontos ao longo do tempo.
+
 
 
 
